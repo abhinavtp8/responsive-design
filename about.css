@@ -22,6 +22,7 @@ body {
     border-bottom: 1px solid rgb(191, 182, 182);
     box-shadow: 1px 0px 10px black;
     position: fixed;
+    background-color: #f5f6f9;
 }
 
 .nav-steps {
@@ -624,5 +625,42 @@ body {
 
     .footer-links {
         justify-content: center;
+    }
+}
+
+/* 412px */
+
+@media (max-width: 412px) {
+
+    .hero-text {
+        text-align: center;
+        padding: 100px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .product-grid,
+    .product-grid-2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card-mission,
+    .card-retailer,
+    .card-sustainability,
+    .card-support {
+        width: 100%;
+    }
+
+    .third-sec {
+        padding: 20px;
+    }
+
+    .third-sec-sub {
+        text-align: center;
     }
 }

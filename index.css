@@ -21,6 +21,7 @@ body {
     border-bottom: 1px solid rgb(191, 182, 182);
     box-shadow: 1px 0px 10px black;
     position: fixed;
+    background-color: #f5f6f9;
 }
 
 .nav-steps {
@@ -631,6 +632,161 @@ body {
         text-align: center;
 
         padding: 30px 20px;
+    }
+
+    .footer-links {
+        justify-content: center;
+    }
+}
+
+/* 412 px */
+
+@media (max-width: 412px) {
+
+    /* NAVBAR */
+
+    .steps {
+        padding: 15px 20px;
+    }
+
+    .nav-steps,
+    .nav-icons {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    /* HERO */
+
+    .section-1 {
+        padding: 90px 15px 20px;
+    }
+
+    .hero-div {
+        grid-template-columns: 1fr;
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-text {
+        padding: 25px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .hero-img {
+        height: 250px;
+    }
+
+    /* PRODUCT GRID */
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .card-watch,
+    .card-airpods,
+    .card-ipad,
+    .card-macbook {
+        grid-column: 1 / -1 !important;
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .cart-content {
+        padding: 0;
+    }
+
+    /* FIX IMAGES */
+
+    .card-watch img,
+    .card-airpods img,
+    .card-ipad img,
+    .card-macbook img {
+        position: static;
+        left: auto;
+        display: block;
+        margin: 15px auto;
+        width: 100%;
+        max-width: 180px;
+        height: auto;
+    }
+
+    /* ACCESSORIES */
+
+    .sec-3-text {
+        padding: 20px 15px;
+    }
+
+    .sec-3-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .sec-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        height: auto;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .sec-grid-1,
+    .sec-grid-2,
+    .sec-grid-3,
+    .sec-grid-4 {
+        grid-column: 1 / -1 !important;
+    }
+
+    .card-homepod,
+    .card-magsafe,
+    .card-sport,
+    .card-pencil {
+        padding: 20px;
+    }
+
+    .card-homepod img,
+    .card-magsafe img,
+    .card-sport img,
+    .card-pencil img {
+        position: static;
+        left: auto;
+        display: block;
+        margin: 0 auto 15px;
+        max-width: 150px;
+        width: 100%;
+        height: auto;
+    }
+
+    /* BUTTONS */
+
+    .airpod-btn,
+    .macbook-btn {
+        width: 100%;
+        max-width: 220px;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+        gap: 20px;
     }
 
     .footer-links {
